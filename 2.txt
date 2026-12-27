@@ -1,0 +1,1559 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>鐵馬漫遊 廟東食光|臺中豐原一日微旅行</title>
+<!-- Tailwind CSS CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+<!-- Google Fonts: Noto Sans TC & Inter -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?
+family=Inter:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700;900&display=s
+wap" rel="stylesheet">
+<!-- Tailwind Custom Theme -->
+<script>
+tailwind.config = {
+theme: {
+extend: {
+fontFamily: {
+sans: ['"Noto Sans TC"', 'Inter', 'sans-serif'],
+},
+colors: {
+forest: {
+50: '#f1f6f3',
+100: '#ddebe3',
+600: '#2d5a46',
+700: '#244d3b',
+800: '#1e4635',
+900: '#143124',
+},
+cream: {
+50: '#faf7f2',
+100: '#f2ece1',
+200: '#e5dac7',
+},
+amberaccent: {
+400: '#fbbf24',
+500: '#f59e0b',
+600: '#d97706',
+700: '#b45309',
+}
+}
+}
+}
+}
+</script>
+<style>
+
+.hero-bg {
+background-color: #1e4635;
+background-image:
+radial-gradient(at 85% 15%, rgba(245, 158, 11, 0.25) 0px, transparent 50%),
+radial-gradient(at 10% 85%, rgba(45, 90, 70, 0.6) 0px, transparent 55%),
+linear-gradient(135deg, #143124 0%, #1e4635 52%, #2d5a46 100%);
+}
+.fade-in-up {
+animation: fadeInUp 0.4s ease-out forwards;
+}
+@keyframes fadeInUp {
+from {
+opacity: 0;
+transform: translateY(12px);
+}
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
+</style>
+</head>
+
+<body class="bg-cream-50 text-stone-800 font-sans antialiased selection:bg-
+amberaccent-500 selection:text-white">
+
+<!-- 1. 頂部導覽列 (Sticky Navbar) -->
+
+<header class="sticky top-0 z-50 bg-cream-50/92 backdrop-blur-md border-b border-
+cream-200 shadow-sm">
+
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-16">
+<!-- Brand Logo -->
+<a href="#top" class="flex items-center gap-2.5 group">
+
+<div class="w-9 h-9 rounded-xl bg-forest-800 text-amberaccent-400 flex items-
+center justify-center shadow-sm group-hover:scale-105 transition-transform">
+
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2"
+
+viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="5.5" cy="17.5" r="3.5"></circle>
+<circle cx="18.5" cy="17.5" r="3.5"></circle>
+<path d="M15 6a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm-3 11.5V14l-3-3 4-3 2
+
+3h2"></path>
+</svg>
+</div>
+<div class="flex flex-col leading-tight">
+<span class="font-bold text-forest-800 tracking-wide text-base sm:text-lg">鐵
+
+馬漫遊 廟東食光</span>
+
+<span class="text-[11px] text-amberaccent-600 font-medium hidden
+
+sm:block">臺中豐原・週末微旅行</span>
+
+</div>
+
+</a>
+<!-- Desktop Navigation -->
+
+<nav class="hidden md:flex items-center gap-5 lg:gap-7 text-sm font-medium text-
+stone-700">
+
+<a href="#features" class="hover:text-forest-800 transition-colors py-2">專題特
+
+色</a>
+
+<a href="#bikeway" class="hover:text-forest-800 transition-colors py-2">鐵馬道
+
+詳解</a>
+
+<a href="#itinerary" class="hover:text-forest-800 transition-colors py-2">遊程時
+
+間軸</a>
+
+<a href="#food" class="hover:text-forest-800 transition-colors py-2">廟東美食</
+
+a>
+
+<a href="#team" class="px-4 py-2 rounded-full bg-forest-800 text-cream-50
+
+hover:bg-forest-600 transition-colors shadow-sm">企劃團隊</a>
+</nav>
+<!-- Mobile Hamburger Button -->
+<button id="mobile-menu-btn" aria-label="開啟選單" class="md:hidden p-2
+rounded-lg text-forest-800 hover:bg-cream-200 transition-colors">
+
+<svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2"
+
+viewBox="0 0 24 24">
+
+<path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4
+
+12h16M4 18h16"></path>
+</svg>
+</button>
+</div>
+</div>
+<!-- Mobile Menu Dropdown -->
+
+<div id="mobile-menu" class="hidden md:hidden bg-cream-50 border-t border-
+cream-200 px-4 py-3 space-y-1.5 shadow-lg">
+
+<a href="#features" class="block px-3 py-2.5 rounded-lg text-stone-700 hover:bg-
+forest-50 hover:text-forest-800 font-medium">專題特色</a>
+
+<a href="#bikeway" class="block px-3 py-2.5 rounded-lg text-stone-700 hover:bg-
+forest-50 hover:text-forest-800 font-medium">鐵馬道詳解</a>
+
+<a href="#itinerary" class="block px-3 py-2.5 rounded-lg text-stone-700 hover:bg-
+forest-50 hover:text-forest-800 font-medium">遊程時間軸</a>
+
+<a href="#food" class="block px-3 py-2.5 rounded-lg text-stone-700 hover:bg-
+forest-50 hover:text-forest-800 font-medium">廟東美食</a>
+
+<a href="#team" class="block px-3 py-2.5 rounded-lg bg-forest-800 text-cream-50
+text-center font-medium mt-2">企劃團隊</a>
+</div>
+</header>
+<!-- 1.5 首頁視覺區 (Hero Section) -->
+
+<section id="top" class="hero-bg relative py-20 sm:py-28 lg:py-32 overflow-hidden text-
+cream-50">
+
+<!-- Decorative Elements -->
+
+<div class="absolute top-12 right-[-60px] w-72 h-72 rounded-full border border-
+amberaccent-400/20 pointer-events-none"></div>
+
+<div class="absolute bottom-[-40px] left-[-40px] w-64 h-64 rounded-full bg-
+amberaccent-500/10 blur-3xl pointer-events-none"></div>
+
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+<div class="max-w-3xl">
+<div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10
+
+backdrop-blur-sm border border-white/15 text-amberaccent-400 text-xs sm:text-sm font-
+medium mb-6">
+
+<span>靜宜大學 觀光事業學系 觀二A 第七組 期末專題</span>
+</div>
+<h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-tight
+mb-6">
+
+鐵馬漫遊 <span class="text-amberaccent-400">廟東食光</span>
+</h1>
+
+<p class="text-base sm:text-xl text-cream-100/90 leading-relaxed mb-9 max-
+w-2xl">
+
+慢活、健康、食光 — 串聯臺中后豐鐵馬道、后里馬場與豐原廟東夜市的週末微旅
+
+行
+</p>
+<div class="flex flex-col sm:flex-row gap-4">
+<a href="#bikeway" class="inline-flex items-center justify-center gap-2 px-7
+py-3.5 rounded-xl bg-amberaccent-600 hover:bg-amberaccent-500 text-white font-bold
+shadow-lg transition-all hover:-translate-y-0.5">
+
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2"
+
+viewBox="0 0 24 24">
+
+<path stroke-linecap="round" stroke-linejoin="round" d="M9
+
+20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6
+10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"></
+path>
+
+</svg>
+查看鐵馬道路線與廁所
+</a>
+<a href="#food" class="inline-flex items-center justify-center gap-2 px-7 py-3.5
+rounded-xl bg-white/10 hover:bg-white/20 border border-white/25 text-cream-50 font-bold
+backdrop-blur-sm transition-all hover:-translate-y-0.5">
+
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2"
+
+viewBox="0 0 24 24">
+
+<path stroke-linecap="round" stroke-linejoin="round" d="M12
+
+6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754
+18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5
+1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+
+</svg>
+探索廟東美食清單
+</a>
+</div>
+
+</div>
+<!-- Quick Overview Strip -->
+<div class="mt-14 pt-8 border-t border-white/15 grid grid-cols-2 sm:grid-cols-4
+gap-6">
+<div>
+<div class="text-2xl sm:text-3xl font-black text-amberaccent-400">約 4.5 km</
+
+div>
+
+<div class="text-xs sm:text-sm text-cream-200/80 mt-1">后豐鐵馬道單程全長</
+
+div>
+</div>
+<div>
+<div class="text-2xl sm:text-3xl font-black text-amberaccent-400">3 處公廁</
+
+div>
+
+<div class="text-xs sm:text-sm text-cream-200/80 mt-1">沿線主要補給節點</
+
+div>
+</div>
+<div>
+<div class="text-2xl sm:text-3xl font-black text-amberaccent-400">5 家名店</
+
+div>
+
+<div class="text-xs sm:text-sm text-cream-200/80 mt-1">小吃・飲品・伴手禮</
+
+div>
+</div>
+<div>
+<div class="text-2xl sm:text-3xl font-black text-amberaccent-400">四季皆宜</
+
+div>
+
+<div class="text-xs sm:text-sm text-cream-200/80 mt-1">週末慢活微旅行</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. 核心體驗亮點 (3欄卡片) -->
+<section id="features" class="py-16 sm:py-24 bg-cream-50">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center max-w-2xl mx-auto mb-14">
+<span class="text-amberaccent-600 font-bold text-xs tracking-widest
+uppercase">Highlights</span>
+<h2 class="text-2xl sm:text-4xl font-black text-forest-800 mt-2">核心體驗亮點</
+h2>
+<p class="text-stone-600 mt-3 text-sm sm:text-base leading-relaxed">
+結合運動休閒與在地文化,打造最適合年輕旅客、背包客與親子家庭的臺中豐原
+
+一日遊程。
+</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+<!-- Feature 1 -->
+
+<div class="bg-white rounded-2xl p-7 border border-cream-200 shadow-sm
+hover:shadow-xl hover:-translate-y-1 transition-all group">
+
+<div class="w-14 h-14 rounded-2xl bg-forest-50 text-forest-800 flex items-center
+
+justify-center mb-6 group-hover:bg-forest-800 group-hover:text-amberaccent-400 transition-
+colors">
+
+<svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2"
+
+viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="5.5" cy="17.5" r="3.5"></circle>
+<circle cx="18.5" cy="17.5" r="3.5"></circle>
+<path d="M15 6a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm-3 11.5V14l-3-3 4-3 2
+
+3h2"></path>
+</svg>
+</div>
+<h3 class="text-xl font-bold text-forest-800 mb-3">慢活鐵馬騎行</h3>
+<p class="text-stone-600 text-sm leading-relaxed">
+騎乘於綠意盎然的后豐鐵馬道經典路線,享受微風拂面的戶外騎行節奏,兼具
+
+健康舒壓與沿途補給便利性。
+
+</p>
+</div>
+<!-- Feature 2 -->
+<div class="bg-white rounded-2xl p-7 border border-cream-200 shadow-sm
+hover:shadow-xl hover:-translate-y-1 transition-all group">
+
+<div class="w-14 h-14 rounded-2xl bg-amber-50 text-amberaccent-600 flex
+items-center justify-center mb-6 group-hover:bg-amberaccent-600 group-hover:text-white
+transition-colors">
+
+<svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2"
+
+viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+
+<path d="M3 21h18M5 21V7l8-4 8 4v14M9 21v-6h6v6"></path>
+</svg>
+</div>
+<h3 class="text-xl font-bold text-forest-800 mb-3">歷史人文風景</h3>
+<p class="text-stone-600 text-sm leading-relaxed">
+跨越壯觀大甲溪「花樑鋼橋」、穿梭百年「九號隧道」,最後抵達充滿歷史氛圍與
+
+親子樂趣的「后里馬場」。
+</p>
+</div>
+<!-- Feature 3 -->
+<div class="bg-white rounded-2xl p-7 border border-cream-200 shadow-sm
+hover:shadow-xl hover:-translate-y-1 transition-all group">
+
+<div class="w-14 h-14 rounded-2xl bg-forest-50 text-forest-600 flex items-center
+justify-center mb-6 group-hover:bg-forest-600 group-hover:text-white transition-colors">
+<svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2"
+
+viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+
+<path d="M18 8h1a4 4 0 0 1 0 8h-1M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0
+
+1-4-4V8zM6 1v3M10 1v3M14 1v3"></path>
+
+</svg>
+
+</div>
+<h3 class="text-xl font-bold text-forest-800 mb-3">在地廟東食光</h3>
+<p class="text-stone-600 text-sm leading-relaxed">
+傍晚回到豐原核心美食聚落廟東夜市,一次收齊傳統肉圓、排骨麵、玫瑰清茶
+
+與老字號鹹蛋糕等必買伴手禮。
+
+</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. 「后豐鐵馬道路線與補給細節」互動區塊(重點功能) -->
+<section id="bikeway" class="py-16 sm:py-24 bg-white border-y border-cream-200">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center max-w-3xl mx-auto mb-10">
+<span class="text-amberaccent-600 font-bold text-xs tracking-widest
+uppercase">Houfeng Bikeway Guide</span>
+<h2 class="text-2xl sm:text-4xl font-black text-forest-800 mt-2">后豐鐵馬道路線與
+補給細節</h2>
+<p class="text-stone-600 mt-3 text-sm sm:text-base">
+清楚標示各節點里程、相隔公里數、預估騎乘時間與沿線公廁位置,騎行途中隨
+
+時查閱超安心。
+</p>
+</div>
+<!-- 總覽數據卡片 -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-10">
+<div class="bg-forest-800 text-cream-50 rounded-2xl p-5 flex items-center gap-4
+shadow-md">
+
+<div class="w-12 h-12 rounded-xl bg-white/10 text-amberaccent-400 flex items-
+center justify-center text-2xl shrink-0">📏</div>
+
+<div>
+<div class="text-xs text-cream-200/80 font-medium">單程全長</div>
+<div class="text-xl sm:text-2xl font-black">約 4.5 km</div>
+</div>
+</div>
+
+<div class="bg-forest-50 border border-forest-100 rounded-2xl p-5 flex items-
+center gap-4">
+
+<div class="w-12 h-12 rounded-xl bg-forest-800/10 text-forest-800 flex items-
+center justify-center text-2xl shrink-0">🚲</div>
+
+<div>
+<div class="text-xs text-stone-500 font-medium">一般腳踏車</div>
+<div class="text-xl sm:text-2xl font-black text-forest-800">約 25–35 分</div>
+</div>
+</div>
+
+<div class="bg-amber-50 border border-amber-200/70 rounded-2xl p-5 flex items-
+center gap-4">
+
+<div class="w-12 h-12 rounded-xl bg-amberaccent-500/15 text-
+amberaccent-600 flex items-center justify-center text-2xl shrink-0">⚡</div>
+
+<div>
+<div class="text-xs text-stone-500 font-medium">電動輔助車</div>
+<div class="text-xl sm:text-2xl font-black text-amberaccent-700">約 15–20 分
+
+</div>
+
+</div>
+</div>
+</div>
+<!-- 互動篩選控制列 -->
+
+<div class="bg-cream-50 rounded-2xl p-4 sm:p-5 border border-cream-200 flex flex-
+col lg:flex-row lg:items-center justify-between gap-4 mb-8">
+
+<!-- 方向切換 -->
+<div class="flex flex-wrap items-center gap-2">
+<span class="text-xs font-bold text-stone-500 mr-1">騎乘方向:</span>
+<button id="dir-outbound" onclick="setDirection('outbound')" class="px-4 py-2
+rounded-xl text-sm font-bold transition-all bg-forest-800 text-white shadow-sm">
+
+去程(起點 → 馬場)
+</button>
+<button id="dir-inbound" onclick="setDirection('inbound')" class="px-4 py-2
+rounded-xl text-sm font-bold transition-all bg-white text-stone-700 border border-cream-200
+hover:bg-cream-100">
+
+回程(馬場 → 起點)
+</button>
+</div>
+<!-- 節點篩選 -->
+<div class="flex flex-wrap items-center gap-2">
+<span class="text-xs font-bold text-stone-500 mr-1">節點篩選:</span>
+<button id="filter-all" onclick="setSupplyFilter('all')" class="px-4 py-2 rounded-xl
+
+text-sm font-bold transition-all bg-amberaccent-600 text-white shadow-sm">
+
+全部
+</button>
+<button id="filter-restroom" onclick="setSupplyFilter('restroom')" class="px-4
+
+py-2 rounded-xl text-sm font-bold transition-all bg-white text-stone-700 border border-
+cream-200 hover:bg-cream-100">
+
+🚻 僅顯示有廁所
+</button>
+<button id="filter-water" onclick="setSupplyFilter('water')" class="px-4 py-2
+rounded-xl text-sm font-bold transition-all bg-white text-stone-700 border border-cream-200
+hover:bg-cream-100">
+
+💧 僅顯示有飲水機
+</button>
+</div>
+</div>
+<!-- 視覺化水平進度條 (桌面版) -->
+
+<div class="hidden md:block bg-cream-50 rounded-2xl p-6 border border-cream-200
+mb-8">
+<div class="flex items-center justify-between text-xs font-bold text-forest-800
+mb-3">
+
+<span id="progress-start-label">國道4號橋下起點 (0.0 km)</span>
+<span id="progress-end-label">后里馬場終點 (4.5 km)</span>
+</div>
+<div id="route-progress-bar" class="relative h-3 bg-cream-200 rounded-full flex
+items-center justify-between px-1">
+
+<!-- Rendered dynamically via JS -->
+</div>
+</div>
+<!-- 節點清單容器 -->
+<div id="bikeway-nodes-list" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Rendered dynamically via JS -->
+</div>
+<!-- 補充騎乘提醒卡片 -->
+<div class="mt-8 bg-amber-50 border-l-4 border-amberaccent-500 rounded-r-2xl p-5
+flex items-start gap-4">
+<div class="text-2xl shrink-0">⚠️</div>
+<div>
+<h4 class="font-bold text-forest-800 text-sm sm:text-base">補充騎乘與補給提
+
+醒</h4>
+
+<p class="text-stone-700 text-xs sm:text-sm mt-1 leading-relaxed">
+九號隧道有開放時間限制(請留意傍晚關閉時間,避免回程受阻)。<strong>設
+施位置、飲水機與店家照片以實地探勘與官方/Google 地圖最新資訊為準</strong>;隧道前
+後休憩區非每處皆有公共飲水機,建議於起點先行裝滿水或於周邊商店補給。
+
+</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. 互動式遊程時間軸 (從靜宜大學出發的一日遊規劃) -->
+<section id="itinerary" class="py-16 sm:py-24 bg-forest-800 text-cream-50 relative
+overflow-hidden">
+<div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image:
+radial-gradient(#fbbf24 1px, transparent 1px); background-size: 28px 28px;"></div>
+<div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+<div>
+<span class="text-amberaccent-400 font-bold text-xs tracking-widest
+
+uppercase">One-Day Itinerary</span>
+
+<h2 class="text-2xl sm:text-4xl font-black mt-2">互動式遊程時間軸</h2>
+<p class="text-cream-200/85 mt-2 text-sm sm:text-base">
+
+從靜宜大學出發的完整一日遊動線規劃,可依需求切換檢視節點。
+</p>
+</div>
+<!-- 篩選按鈕 -->
+<div class="inline-flex p-1.5 rounded-xl bg-forest-900/70 border border-white/10
+self-start">
+
+<button data-filter="all" class="route-tab px-4 py-2 rounded-lg text-sm font-bold
+
+transition-all bg-amberaccent-600 text-white shadow">
+
+全部節點
+</button>
+
+<button data-filter="ride" class="route-tab px-4 py-2 rounded-lg text-sm font-
+bold transition-all text-cream-200 hover:text-white">
+
+景點騎行
+</button>
+
+<button data-filter="food" class="route-tab px-4 py-2 rounded-lg text-sm font-
+bold transition-all text-cream-200 hover:text-white">
+
+美食巡禮
+</button>
+</div>
+</div>
+<!-- Timeline -->
+<div class="relative space-y-6 before:content-[''] before:absolute before:left-5
+sm:before:left-8 before:top-4 before:bottom-4 before:w-0.5 before:bg-amberaccent-400/40">
+<!-- Item 1 -->
+<div class="timeline-item relative pl-14 sm:pl-20 fade-in-up" data-type="ride">
+
+<div class="absolute left-2.5 sm:left-5 top-5 w-6 h-6 rounded-full bg-
+amberaccent-500 border-4 border-forest-800 shadow"></div>
+
+<div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl
+
+p-5 sm:p-6 hover:bg-white/15 transition-colors">
+
+<div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+
+<span class="px-3 py-1 rounded-full bg-amberaccent-500/25 text-
+amberaccent-400 text-xs font-bold">08:30 – 10:00</span>
+
+<span class="text-xs px-2.5 py-0.5 rounded bg-forest-900 text-
+cream-100">交通銜接</span>
+
+</div>
+<h3 class="text-lg sm:text-xl font-bold text-white">靜宜大學出發 → 豐原 / 鐵
+
+馬道起點</h3>
+
+<p class="text-cream-100/85 text-sm mt-2 leading-relaxed">
+搭乘公車轉乘前往豐原與國道4號橋下起點。事前透過 Google 地圖標示路
+
+線並計算轉乘時間與停留點,確保整日行程順暢銜接。
+
+</p>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="timeline-item relative pl-14 sm:pl-20 fade-in-up" data-type="ride">
+
+<div class="absolute left-2.5 sm:left-5 top-5 w-6 h-6 rounded-full bg-
+emerald-400 border-4 border-forest-800 shadow"></div>
+
+<div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl
+
+p-5 sm:p-6 hover:bg-white/15 transition-colors">
+
+<div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+<span class="px-3 py-1 rounded-full bg-emerald-400/20 text-emerald-300
+
+text-xs font-bold">10:00 – 12:30</span>
+
+<span class="text-xs px-2.5 py-0.5 rounded bg-forest-900 text-
+cream-100">自行車騎行</span>
+
+</div>
+<h3 class="text-lg sm:text-xl font-bold text-white">后豐鐵馬道(花樑鋼橋・九
+
+號隧道)</h3>
+
+<p class="text-cream-100/85 text-sm mt-2 leading-relaxed">
+租借一般腳踏車或電輔車展開 4.5 km 慢活騎行,途經跨越大甲溪的花樑鋼
+
+橋與涼爽的九號隧道,可善用隧道前後休憩區公廁與遮蔭座椅補給。
+
+</p>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="timeline-item relative pl-14 sm:pl-20 fade-in-up" data-type="ride">
+
+<div class="absolute left-2.5 sm:left-5 top-5 w-6 h-6 rounded-full bg-
+emerald-400 border-4 border-forest-800 shadow"></div>
+
+<div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl
+
+p-5 sm:p-6 hover:bg-white/15 transition-colors">
+
+<div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+<span class="px-3 py-1 rounded-full bg-emerald-400/20 text-emerald-300
+
+text-xs font-bold">13:30 – 15:30</span>
+
+<span class="text-xs px-2.5 py-0.5 rounded bg-forest-900 text-
+cream-100">景點停留</span>
+
+</div>
+<h3 class="text-lg sm:text-xl font-bold text-white">后里馬場探索與休憩</h3>
+<p class="text-cream-100/85 text-sm mt-2 leading-relaxed">
+抵達鐵馬道終點后里馬場,周邊與遊客中心設有公廁。在此放鬆停留、拍照
+
+打卡並感受百年歷史與綠意交融的休閒氛圍。
+
+</p>
+</div>
+</div>
+<!-- Item 4 -->
+<div class="timeline-item relative pl-14 sm:pl-20 fade-in-up" data-type="food">
+<div class="absolute left-2.5 sm:left-5 top-5 w-6 h-6 rounded-full bg-orange-400
+
+border-4 border-forest-800 shadow"></div>
+
+<div class="bg-white/10 backdrop-blur-sm border border-amberaccent-400/35
+
+rounded-2xl p-5 sm:p-6 hover:bg-white/15 transition-colors">
+
+<div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+<span class="px-3 py-1 rounded-full bg-orange-400/25 text-orange-300
+
+text-xs font-bold">17:00 – 19:30</span>
+
+<span class="text-xs px-2.5 py-0.5 rounded bg-amberaccent-600 text-
+white">美食・伴手禮收尾</span>
+
+</div>
+<h3 class="text-lg sm:text-xl font-bold text-white">豐原廟東夜市食光巡禮</
+
+h3>
+
+<p class="text-cream-100/85 text-sm mt-2 leading-relaxed">
+傍晚回到豐原廟東夜市大快朵頤!必吃正老牌豐原肉圓、廟東清水排骨麵,
+
+搭配 T4 清茶達人玫瑰清茶解膩,最後帶上義華餅舖鹹蛋糕與鴻鼎菓子完美收尾。
+
+</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. 廟東美食與伴手禮圖鑑 (5家指定店家) -->
+<section id="food" class="py-16 sm:py-24 bg-cream-100">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="max-w-2xl mb-12">
+<span class="text-amberaccent-600 font-bold text-xs tracking-widest
+uppercase">Food &amp; Souvenirs</span>
+<h2 class="text-2xl sm:text-4xl font-black text-forest-800 mt-2">廟東美食與伴手禮
+圖鑑</h2>
+<p class="text-stone-600 mt-2 text-sm sm:text-base">
+精選 5 家豐原在地代表名店,支援一鍵「複製店名」與開啟「Google 地圖搜尋」。
+</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Store 1:正老牌豐原肉圓 -->
+<article class="bg-white rounded-2xl overflow-hidden border border-cream-200
+shadow-sm hover:shadow-xl transition-all flex flex-col">
+
+<div class="relative h-44 bg-gradient-to-br from-amberaccent-600 to-
+orange-800 overflow-hidden group">
+
+<img src="GEM_PHOTO_BE9B7004-CF4A-47FC-9782-
+
+AAEDFA52BD3F_L0_001_E08B668A-0E7D-46FE-A1EC-E8ED11F4527D_IMG_5102.jpeg"
+
+alt="正老牌豐原肉圓"
+onerror="this.style.display='none'"
+class="w-full h-full object-cover group-hover:scale-105 transition-transform
+
+duration-500">
+
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-
+black/15"></div>
+
+<div class="absolute inset-0 p-5 flex flex-col justify-between text-white">
+<div class="flex justify-between items-start">
+<span class="px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-sm
+
+text-xs font-bold border border-white/20">經典小吃</span>
+<span class="text-2xl drop-shadow">🥟</span>
+</div>
+
+<div class="flex items-end justify-between gap-2">
+<h3 class="text-xl font-black drop-shadow-sm">正老牌豐原肉圓</h3>
+<a href="https://www.google.com/maps/search/?api=1&query=正老牌豐
+
+原肉圓" target="_blank" rel="noopener noreferrer"
+
+class="shrink-0 px-2.5 py-1 rounded-lg bg-black/55 hover:bg-
+amberaccent-600 backdrop-blur-sm text-[11px] font-bold text-white border border-white/25
+
+transition-colors">
+
+查看地圖實景照片
+</a>
+</div>
+</div>
+</div>
+<div class="p-5 flex-1 flex flex-col justify-between">
+<p class="text-stone-600 text-sm leading-relaxed mb-5">
+外皮 Q 彈滑嫩、內餡飽滿紮實,淋上特製甜米醬與蒜泥,是走進廟東夜市不
+
+可錯過的經典在地小吃。
+</p>
+<div class="flex gap-2.5">
+<button onclick="copyStoreName('正老牌豐原肉圓')" class="flex-1 py-2.5
+
+px-3 rounded-xl bg-cream-100 hover:bg-cream-200 text-stone-700 text-xs sm:text-sm font-
+bold transition-colors flex items-center justify-center gap-1.5">
+
+複製店名
+</button>
+<a href="https://www.google.com/maps/search/?api=1&query=正老牌豐原
+
+肉圓" target="_blank" rel="noopener noreferrer" class="flex-1 py-2.5 px-3 rounded-xl bg-
+forest-800 hover:bg-forest-600 text-white text-xs sm:text-sm font-bold transition-colors flex
+
+items-center justify-center gap-1.5">
+Google 地圖搜尋
+</a>
+</div>
+</div>
+</article>
+<!-- Store 2:廟東清水排骨麵 -->
+<article class="bg-white rounded-2xl overflow-hidden border border-cream-200
+shadow-sm hover:shadow-xl transition-all flex flex-col">
+
+<div class="relative h-44 bg-gradient-to-br from-red-900 to-amberaccent-700
+
+overflow-hidden group">
+<img
+
+src="GEM_PHOTO_7E7BD699-7A8B-48D1-9E5F-682C50025CF2_L0_001_A2E632A1-637
+A-4B23-A5A7-E527F957D3D9_IMG_5105.jpeg"
+alt="廟東清水排骨麵"
+onerror="this.style.display='none'"
+class="w-full h-full object-cover group-hover:scale-105 transition-transform
+
+duration-500">
+
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-
+black/15"></div>
+
+<div class="absolute inset-0 p-5 flex flex-col justify-between text-white">
+
+<div class="flex justify-between items-start">
+<span class="px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-sm
+
+text-xs font-bold border border-white/20">必吃人氣</span>
+<span class="text-2xl drop-shadow">🍜</span>
+</div>
+<div class="flex items-end justify-between gap-2">
+<h3 class="text-xl font-black drop-shadow-sm">廟東清水排骨麵</h3>
+<a href="https://www.google.com/maps/search/?api=1&query=廟東清水
+
+排骨麵" target="_blank" rel="noopener noreferrer"
+
+class="shrink-0 px-2.5 py-1 rounded-lg bg-black/55 hover:bg-
+amberaccent-600 backdrop-blur-sm text-[11px] font-bold text-white border border-white/25
+
+transition-colors">
+
+查看地圖實景照片
+</a>
+</div>
+</div>
+</div>
+<div class="p-5 flex-1 flex flex-col justify-between">
+<p class="text-stone-600 text-sm leading-relaxed mb-5">
+廟東代表性排隊名店,排骨酥軟嫩入味、湯頭濃郁香醇,騎完鐵馬來一碗暖
+
+胃又補充滿滿體力。
+</p>
+<div class="flex gap-2.5">
+<button onclick="copyStoreName('廟東清水排骨麵')" class="flex-1 py-2.5
+
+px-3 rounded-xl bg-cream-100 hover:bg-cream-200 text-stone-700 text-xs sm:text-sm font-
+bold transition-colors flex items-center justify-center gap-1.5">
+
+複製店名
+</button>
+<a href="https://www.google.com/maps/search/?api=1&query=廟東清水排
+
+骨麵" target="_blank" rel="noopener noreferrer" class="flex-1 py-2.5 px-3 rounded-xl bg-
+forest-800 hover:bg-forest-600 text-white text-xs sm:text-sm font-bold transition-colors flex
+
+items-center justify-center gap-1.5">
+Google 地圖搜尋
+</a>
+</div>
+</div>
+</article>
+<!-- Store 3:T4清茶達人廟東總店 -->
+<article class="bg-white rounded-2xl overflow-hidden border border-cream-200
+shadow-sm hover:shadow-xl transition-all flex flex-col">
+
+<div class="relative h-44 bg-gradient-to-br from-forest-700 to-teal-800 overflow-
+hidden group">
+
+<img src="GEM_PHOTO_60F8C948-0C2E-4E09-
+A4CF-3AD54524067A_L0_001_8E9CD5E5-488B-4151-BF64-
+F2C7E48CEFAB_IMG_5103.jpeg"
+alt="T4清茶達人廟東總店"
+onerror="this.style.display='none'"
+
+class="w-full h-full object-cover group-hover:scale-105 transition-transform
+
+duration-500">
+
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-
+black/15"></div>
+
+<div class="absolute inset-0 p-5 flex flex-col justify-between text-white">
+<div class="flex justify-between items-start">
+<span class="px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-sm
+
+text-xs font-bold border border-white/20">招牌:玫瑰清茶</span>
+<span class="text-2xl drop-shadow">🧋</span>
+</div>
+<div class="flex items-end justify-between gap-2">
+<h3 class="text-xl font-black drop-shadow-sm">T4清茶達人廟東總店</
+
+h3>
+
+<a href="https://www.google.com/maps/search/?api=1&query=T4清茶達
+
+人廟東總店" target="_blank" rel="noopener noreferrer"
+
+class="shrink-0 px-2.5 py-1 rounded-lg bg-black/55 hover:bg-
+amberaccent-600 backdrop-blur-sm text-[11px] font-bold text-white border border-white/25
+
+transition-colors">
+
+查看地圖實景照片
+</a>
+</div>
+</div>
+</div>
+<div class="p-5 flex-1 flex flex-col justify-between">
+<p class="text-stone-600 text-sm leading-relaxed mb-5">
+招牌「玫瑰清茶」茶韻清雅、花香迷人,清爽解膩又消暑,是逛廟東夜市的最
+
+佳手搖飲搭配。
+</p>
+<div class="flex gap-2.5">
+<button onclick="copyStoreName('T4清茶達人廟東總店')" class="flex-1
+py-2.5 px-3 rounded-xl bg-cream-100 hover:bg-cream-200 text-stone-700 text-xs sm:text-sm
+font-bold transition-colors flex items-center justify-center gap-1.5">
+
+複製店名
+</button>
+<a href="https://www.google.com/maps/search/?api=1&query=T4清茶達人
+
+廟東總店" target="_blank" rel="noopener noreferrer" class="flex-1 py-2.5 px-3 rounded-xl bg-
+forest-800 hover:bg-forest-600 text-white text-xs sm:text-sm font-bold transition-colors flex
+
+items-center justify-center gap-1.5">
+Google 地圖搜尋
+</a>
+</div>
+</div>
+</article>
+<!-- Store 4:義華餅舖 -->
+<article class="bg-white rounded-2xl overflow-hidden border border-cream-200
+shadow-sm hover:shadow-xl transition-all flex flex-col">
+
+<div class="relative h-44 bg-gradient-to-br from-amberaccent-500 to-yellow-700
+
+overflow-hidden group">
+
+<img src="GEM_PHOTO_D0AE5056-F4B6-4885-AE92-
+
+A1E8F3256BA2_L0_001_16C3EE44-2EE1-4F23-A49B-C648AD249FDB_IMG_5101.jpeg"
+
+alt="義華餅舖(招牌鹹蛋糕)"
+onerror="this.style.display='none'"
+class="w-full h-full object-cover group-hover:scale-105 transition-transform
+
+duration-500">
+
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-
+black/15"></div>
+
+<div class="absolute inset-0 p-5 flex flex-col justify-between text-white">
+<div class="flex justify-between items-start">
+<span class="px-2.5 py-1 rounded-full bg-white/25 backdrop-blur-sm
+
+text-xs font-bold border border-white/20">招牌:鹹蛋糕伴手禮</span>
+<span class="text-2xl drop-shadow">🍰</span>
+</div>
+<div class="flex items-end justify-between gap-2">
+<h3 class="text-xl font-black drop-shadow-sm">義華餅舖</h3>
+<a href="https://www.google.com/maps/search/?api=1&query=義華餅舖
+
++豐原" target="_blank" rel="noopener noreferrer"
+
+class="shrink-0 px-2.5 py-1 rounded-lg bg-black/55 hover:bg-
+amberaccent-600 backdrop-blur-sm text-[11px] font-bold text-white border border-white/25
+
+transition-colors">
+
+查看地圖實景照片
+</a>
+</div>
+</div>
+</div>
+<div class="p-5 flex-1 flex flex-col justify-between">
+<p class="text-stone-600 text-sm leading-relaxed mb-5">
+豐原老字號糕餅名店,招牌「鹹蛋糕」鬆軟綿密、內餡鹹甜交織,是送禮自用
+
+兩相宜的經典伴手禮。
+</p>
+<div class="flex gap-2.5">
+<button onclick="copyStoreName('義華餅舖')" class="flex-1 py-2.5 px-3
+rounded-xl bg-cream-100 hover:bg-cream-200 text-stone-700 text-xs sm:text-sm font-bold
+transition-colors flex items-center justify-center gap-1.5">
+
+複製店名
+</button>
+<a href="https://www.google.com/maps/search/?api=1&query=義華餅舖
+
++豐原" target="_blank" rel="noopener noreferrer" class="flex-1 py-2.5 px-3 rounded-xl bg-
+forest-800 hover:bg-forest-600 text-white text-xs sm:text-sm font-bold transition-colors flex
+
+items-center justify-center gap-1.5">
+Google 地圖搜尋
+</a>
+</div>
+</div>
+</article>
+
+<!-- Store 5:鴻鼎菓子 -->
+<article class="bg-white rounded-2xl overflow-hidden border border-cream-200
+shadow-sm hover:shadow-xl transition-all flex flex-col">
+
+<div class="relative h-44 bg-gradient-to-br from-stone-700 to-amberaccent-700
+
+overflow-hidden group">
+
+<img src="GEM_PHOTO_5DAEA5FD-6614-4674-A2D5-
+
+D268C5FE24C2_L0_001_498A77AC-24D2-4C9E-AE35-1444540682BD_IMG_5104.jpeg"
+
+alt="鴻鼎菓子"
+onerror="this.style.display='none'"
+class="w-full h-full object-cover group-hover:scale-105 transition-transform
+
+duration-500">
+
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-
+black/15"></div>
+
+<div class="absolute inset-0 p-5 flex flex-col justify-between text-white">
+<div class="flex justify-between items-start">
+<span class="px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-sm
+
+text-xs font-bold border border-white/20">人氣伴手禮</span>
+<span class="text-2xl drop-shadow">🍪</span>
+</div>
+<div class="flex items-end justify-between gap-2">
+<h3 class="text-xl font-black drop-shadow-sm">鴻鼎菓子</h3>
+<a href="https://www.google.com/maps/search/?api=1&query=鴻鼎菓子
+
++豐原" target="_blank" rel="noopener noreferrer"
+
+class="shrink-0 px-2.5 py-1 rounded-lg bg-black/55 hover:bg-
+amberaccent-600 backdrop-blur-sm text-[11px] font-bold text-white border border-white/25
+
+transition-colors">
+
+查看地圖實景照片
+</a>
+</div>
+</div>
+</div>
+<div class="p-5 flex-1 flex flex-col justify-between">
+<p class="text-stone-600 text-sm leading-relaxed mb-5">
+豐原高人氣甜點伴手禮品牌,以精緻曲奇餅乾與堅果塔聞名,包裝質感出
+
+眾,適合旅後分享給親友。
+</p>
+<div class="flex gap-2.5">
+<button onclick="copyStoreName('鴻鼎菓子')" class="flex-1 py-2.5 px-3
+rounded-xl bg-cream-100 hover:bg-cream-200 text-stone-700 text-xs sm:text-sm font-bold
+transition-colors flex items-center justify-center gap-1.5">
+
+複製店名
+</button>
+<a href="https://www.google.com/maps/search/?api=1&query=鴻鼎菓子
+
++豐原" target="_blank" rel="noopener noreferrer" class="flex-1 py-2.5 px-3 rounded-xl bg-
+forest-800 hover:bg-forest-600 text-white text-xs sm:text-sm font-bold transition-colors flex
+
+items-center justify-center gap-1.5">
+Google 地圖搜尋
+
+</a>
+</div>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- 6. 實地探勘企劃(5W1H 精簡介紹) -->
+<section class="py-16 sm:py-24 bg-cream-50">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center max-w-2xl mx-auto mb-12">
+<span class="text-amberaccent-600 font-bold text-xs tracking-widest
+uppercase">5W1H Project Overview</span>
+<h2 class="text-2xl sm:text-4xl font-black text-forest-800 mt-2">實地探勘企劃
+(5W1H)</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+<div class="bg-white rounded-2xl p-6 border border-cream-200 shadow-sm">
+<div class="text-xs font-black text-amberaccent-600 mb-1">WHAT・主題內容</
+
+div>
+
+<p class="text-sm text-stone-700 leading-relaxed">結合臺中豐原戶外鐵馬觀光
+
+與在地美食,推廣慢活、健康兼具食光饗宴的旅遊風格。</p>
+</div>
+<div class="bg-white rounded-2xl p-6 border border-cream-200 shadow-sm">
+<div class="text-xs font-black text-amberaccent-600 mb-1">WHY・創作動機</
+
+div>
+
+<p class="text-sm text-stone-700 leading-relaxed">透過實地探勘與遊程迭代,
+
+以數位媒體整合地圖、時間與美食資訊,提升實用與視覺吸引力。</p>
+</div>
+<div class="bg-white rounded-2xl p-6 border border-cream-200 shadow-sm">
+<div class="text-xs font-black text-amberaccent-600 mb-1">WHO・目標受眾</
+
+div>
+
+<p class="text-sm text-stone-700 leading-relaxed">喜愛戶外活動與美食探索的
+
+年輕旅客、背包客、親子家庭及文化美食愛好者。</p>
+</div>
+<div class="bg-white rounded-2xl p-6 border border-cream-200 shadow-sm">
+<div class="text-xs font-black text-amberaccent-600 mb-1">WHERE・觀光場域
+
+</div>
+
+<p class="text-sm text-stone-700 leading-relaxed">串聯后豐鐵馬道、后里馬場、
+
+廟東夜市與 5 家在地特色小吃及伴手禮名店。</p>
+</div>
+<div class="bg-white rounded-2xl p-6 border border-cream-200 shadow-sm">
+<div class="text-xs font-black text-amberaccent-600 mb-1">WHEN・旅遊時機</
+
+div>
+
+<p class="text-sm text-stone-700 leading-relaxed">四季皆宜、尤適合週末假期;
+
+規劃自靜宜大學出發,結合公車與自行車的完整一日遊程。</p>
+
+</div>
+<div class="bg-white rounded-2xl p-6 border border-cream-200 shadow-sm">
+<div class="text-xs font-black text-amberaccent-600 mb-1">WHICH・媒體形式</
+
+div>
+
+<p class="text-sm text-stone-700 leading-relaxed">整合響應式網頁、Google 地
+
+圖定位連結、路線進度與實地補給資訊的綜合數位觀光導覽。</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 團隊頁尾 (Footer) -->
+<footer id="team" class="bg-forest-900 text-cream-100 py-14 border-t border-forest-800">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center
+gap-6 pb-8 border-b border-white/10">
+<div>
+<h3 class="text-2xl font-black text-white">鐵馬漫遊 廟東食光</h3>
+<p class="text-amberaccent-400 font-medium text-sm mt-1">
+靜宜大學 觀光事業學系 觀二A 第七組
+</p>
+</div>
+<div class="flex flex-wrap gap-2.5">
+
+<span class="px-4 py-1.5 rounded-full bg-white/10 border border-white/15 text-
+sm font-medium">廖翰廷</span>
+
+<span class="px-4 py-1.5 rounded-full bg-white/10 border border-white/15 text-
+sm font-medium">林宜葳</span>
+
+<span class="px-4 py-1.5 rounded-full bg-white/10 border border-white/15 text-
+sm font-medium">林冠穎</span>
+
+<span class="px-4 py-1.5 rounded-full bg-white/10 border border-white/15 text-
+sm font-medium">陳冠旻</span>
+
+</div>
+</div>
+<div class="pt-7 flex flex-col sm:flex-row justify-between items-start sm:items-center
+gap-4 text-xs sm:text-sm text-cream-200/75 leading-relaxed">
+<p>※ 本網頁資訊整理自專題實地探勘與公開資料,<strong>設施、飲水機與開放
+時間以現場公告與實地探勘為準</strong>。</p>
+<p class="shrink-0">© 2026 鐵馬漫遊 廟東食光 專題團隊</p>
+</div>
+</div>
+</footer>
+<!-- Toast Notification -->
+<div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-5 py-3 rounded-full
+bg-forest-900 text-white text-sm font-bold shadow-xl border border-amberaccent-400/40
+opacity-0 translate-y-4 pointer-events-none transition-all duration-300">
+</div>
+
+<!-- JavaScript 互動邏輯 -->
+<script>
+// 手機版漢堡選單切換
+const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+const mobileMenu = document.getElementById('mobile-menu');
+if (mobileMenuBtn && mobileMenu) {
+mobileMenuBtn.addEventListener('click', () => {
+mobileMenu.classList.toggle('hidden');
+});
+mobileMenu.querySelectorAll('a').forEach(link => {
+link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+});
+}
+// 后豐鐵馬道節點資料(含廁所、飲水機/補水點、Google 地圖連結與可替換景觀照片)
+const bikewayData = {
+outbound: [
+{
+name: '國道4號橋下起點',
+km: '0.0 km',
+interval: '起點',
+time: '出發點',
+hasRestroom: true,
+hasWater: false,
+waterNote: '無固定公共飲水機,但周邊有租車行與超商可補給',
+mapQuery: '后豐鐵馬道+國道四號橋下起點',
+photo: 'https://images.unsplash.com/photo-1471506480208-91b3a4cc7a67?
+
+auto=format&fit=crop&w=800&q=80',
+
+desc: '起點停車場與租車處旁設有公廁。出發前建議先於周邊超商或租車行完成
+
+補水與車輛檢查。'
+},
+{
+name: '花樑鋼橋',
+km: '約 1.5 km',
+interval: '距上一站 +1.5 km',
+time: '一般車約 8–10 分 / 電輔車約 5 分',
+hasRestroom: false,
+hasWater: false,
+waterNote: '無廁所與飲水機,請自備水壺',
+mapQuery: '后豐鐵馬道+花樑鋼橋',
+photo: 'https://images.unsplash.com/photo-1469474968028-56623f02e42e?
+
+auto=format&fit=crop&w=800&q=80',
+
+desc: '壯觀跨越大甲溪百年鋼橋景觀,是拍照打卡的經典地標。'
+},
+{
+name: '九號隧道南北口休憩區',
+km: '約 2.1 km',
+
+interval: '距上一站 +0.6 km',
+time: '一般車約 4–5 分 / 電輔車約 2–3 分',
+hasRestroom: true,
+hasWater: true,
+waterNote: '部分休憩區與周邊店家可補水(以現場公告為準)',
+mapQuery: '后豐鐵馬道+九號隧道',
+photo: 'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?
+
+auto=format&fit=crop&w=800&q=80',
+
+desc: '隧道南北口休憩區設有公廁與遮蔭座椅,騎行途中可安心停留休息與補充
+
+水分。'
+},
+{
+name: '后里馬場終點',
+km: '約 4.5 km',
+interval: '距上一站 +2.4 km',
+time: '一般車約 12–15 分 / 電輔車約 7–9 分',
+hasRestroom: true,
+hasWater: true,
+waterNote: '設有飲水機與販賣機(依園區開放區域為準)',
+mapQuery: '后里馬場',
+photo: 'https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?
+
+auto=format&fit=crop&w=800&q=80',
+
+desc: '馬場周邊與遊客中心設有公廁、飲水機與販賣機,可結合馬場參觀與休憩
+
+補給。'
+}
+],
+inbound: [
+{
+name: '后里馬場出發',
+km: '4.5 km',
+interval: '回程起點',
+time: '出發點',
+hasRestroom: true,
+hasWater: true,
+waterNote: '設有飲水機與販賣機(依園區開放區域為準)',
+mapQuery: '后里馬場',
+photo: 'https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?
+
+auto=format&fit=crop&w=800&q=80',
+
+desc: '馬場周邊與遊客中心設有公廁,建議回程出發前先裝滿水稍作補給。'
+},
+{
+name: '九號隧道南北口休憩區',
+km: '約 2.1 km',
+interval: '距上一站 +2.4 km',
+time: '一般車約 12–15 分 / 電輔車約 7–9 分',
+hasRestroom: true,
+hasWater: true,
+waterNote: '部分休憩區與周邊店家可補水(以現場公告為準)',
+
+mapQuery: '后豐鐵馬道+九號隧道',
+photo: 'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?
+
+auto=format&fit=crop&w=800&q=80',
+
+desc: '隧道南北口休憩區設有公廁與遮蔭座椅,並請留意隧道開放時間限制。'
+},
+{
+name: '花樑鋼橋',
+km: '約 1.5 km',
+interval: '距上一站 +0.6 km',
+time: '一般車約 4–5 分 / 電輔車約 2–3 分',
+hasRestroom: false,
+hasWater: false,
+waterNote: '無廁所與飲水機,請自備水壺',
+mapQuery: '后豐鐵馬道+花樑鋼橋',
+photo: 'https://images.unsplash.com/photo-1469474968028-56623f02e42e?
+
+auto=format&fit=crop&w=800&q=80',
+
+desc: '再次跨越大甲溪百年鋼橋,回程順光時段風景同樣迷人。'
+},
+{
+name: '國道4號橋下終點',
+km: '0.0 km',
+interval: '距上一站 +1.5 km',
+time: '一般車約 8–10 分 / 電輔車約 5 分',
+hasRestroom: true,
+hasWater: false,
+waterNote: '無固定公共飲水機,但周邊有租車行與超商可補給',
+mapQuery: '后豐鐵馬道+國道四號橋下起點',
+photo: 'https://images.unsplash.com/photo-1471506480208-91b3a4cc7a67?
+
+auto=format&fit=crop&w=800&q=80',
+
+desc: '返回停車場與租車處還車,旁有公廁可供整理,準備前往豐原廟東夜市。'
+}
+]
+};
+let currentDirection = 'outbound';
+let currentSupplyFilter = 'all'; // 'all' | 'restroom' | 'water'
+function setDirection(dir) {
+currentDirection = dir;
+const outBtn = document.getElementById('dir-outbound');
+const inBtn = document.getElementById('dir-inbound');
+if (dir === 'outbound') {
+
+outBtn.className = 'px-4 py-2 rounded-xl text-sm font-bold transition-all bg-
+forest-800 text-white shadow-sm';
+
+inBtn.className = 'px-4 py-2 rounded-xl text-sm font-bold transition-all bg-white
+text-stone-700 border border-cream-200 hover:bg-cream-100';
+document.getElementById('progress-start-label').textContent = '國道4號橋下起點
+(0.0 km)';
+
+document.getElementById('progress-end-label').textContent = '后里馬場終點 (4.5
+km)';
+} else {
+
+inBtn.className = 'px-4 py-2 rounded-xl text-sm font-bold transition-all bg-
+forest-800 text-white shadow-sm';
+
+outBtn.className = 'px-4 py-2 rounded-xl text-sm font-bold transition-all bg-white
+text-stone-700 border border-cream-200 hover:bg-cream-100';
+document.getElementById('progress-start-label').textContent = '后里馬場出發 (4.5
+km)';
+document.getElementById('progress-end-label').textContent = '國道4號橋下終點
+(0.0 km)';
+}
+renderBikeway();
+}
+function setSupplyFilter(mode) {
+currentSupplyFilter = mode;
+const allBtn = document.getElementById('filter-all');
+const wcBtn = document.getElementById('filter-restroom');
+const waterBtn = document.getElementById('filter-water');
+const inactiveClass = 'px-4 py-2 rounded-xl text-sm font-bold transition-all bg-white
+text-stone-700 border border-cream-200 hover:bg-cream-100';
+allBtn.className = inactiveClass;
+wcBtn.className = inactiveClass;
+waterBtn.className = inactiveClass;
+if (mode === 'all') {
+
+allBtn.className = 'px-4 py-2 rounded-xl text-sm font-bold transition-all bg-
+amberaccent-600 text-white shadow-sm';
+
+} else if (mode === 'restroom') {
+
+wcBtn.className = 'px-4 py-2 rounded-xl text-sm font-bold transition-all bg-
+forest-800 text-white shadow-sm';
+
+} else {
+
+waterBtn.className = 'px-4 py-2 rounded-xl text-sm font-bold transition-all bg-
+sky-700 text-white shadow-sm';
+
+}
+renderBikeway();
+}
+function renderBikeway() {
+const list = bikewayData[currentDirection];
+const filtered = list.filter(n => {
+if (currentSupplyFilter === 'restroom') return n.hasRestroom;
+if (currentSupplyFilter === 'water') return n.hasWater;
+return true;
+});
+
+// 進度條節點渲染
+const bar = document.getElementById('route-progress-bar');
+bar.innerHTML = list.map(node => {
+const isMatch = currentSupplyFilter === 'all'
+|| (currentSupplyFilter === 'restroom' && node.hasRestroom)
+|| (currentSupplyFilter === 'water' && node.hasWater);
+const dotColor = node.hasRestroom ? 'bg-forest-800 border-amberaccent-400' :
+'bg-stone-300 border-white';
+return `
+<div class="relative flex flex-col items-center ${isMatch ? 'opacity-100' :
+
+'opacity-30'} transition-opacity">
+
+<div class="w-5 h-5 rounded-full border-4 ${dotColor} shadow-sm"></div>
+
+<span class="absolute top-6 whitespace-nowrap text-[11px] font-bold text-
+stone-600">${node.name.replace('南北口休憩區', '').replace('國道4號橋下', '起/終點')}</
+
+span>
+
+</div>
+`;
+}).join('');
+// 節點卡片渲染
+const container = document.getElementById('bikeway-nodes-list');
+container.innerHTML = filtered.map((node, idx) => `
+<div class="bg-cream-50 rounded-2xl overflow-hidden border $
+
+{node.hasRestroom ? 'border-forest-100' : 'border-cream-200'} shadow-sm hover:shadow-
+md transition-all fade-in-up flex flex-col">
+
+<div class="relative h-40 bg-gradient-to-br from-forest-800 to-forest-600
+
+overflow-hidden group">
+
+<img src="${node.photo}"
+alt="${node.name} 附近景觀"
+onerror="this.style.display='none'"
+class="w-full h-full object-cover group-hover:scale-105 transition-transform
+
+duration-500">
+
+<div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-
+transparent"></div>
+
+<div class="absolute bottom-3 left-4 right-4 flex items-end justify-between
+
+gap-2">
+
+<div class="flex items-center gap-2">
+<span class="w-7 h-7 rounded-lg bg-amberaccent-600 text-white text-xs
+
+font-black flex items-center justify-center shadow">${idx + 1}</span>
+
+<h3 class="text-lg font-black text-white drop-shadow">${node.name}</
+
+h3>
+
+</div>
+</div>
+</div>
+<div class="p-5 flex-1 flex flex-col justify-between">
+<div>
+<div class="flex flex-wrap items-center gap-2 mb-3">
+
+${node.hasRestroom
+
+? '<span class="px-2.5 py-1 rounded-full bg-forest-800 text-
+amberaccent-400 text-xs font-bold">🚻 有廁所</span>'
+
+: '<span class="px-2.5 py-1 rounded-full bg-stone-200 text-stone-600
+
+text-xs font-bold">無廁所</span>'
+
+}
+${node.hasWater
+? '<span class="px-2.5 py-1 rounded-full bg-sky-700 text-white text-xs
+
+font-bold">💧 飲水機/補水點</span>'
+
+: '<span class="px-2.5 py-1 rounded-full bg-stone-200 text-stone-600
+
+text-xs font-bold">無固定飲水機</span>'
+
+}
+</div>
+<div class="flex flex-wrap gap-2 text-xs font-bold mb-3">
+<span class="px-2.5 py-1 rounded-lg bg-white border border-cream-200
+
+text-forest-800">里程:${node.km}</span>
+
+<span class="px-2.5 py-1 rounded-lg bg-amber-50 border border-
+amber-200 text-amberaccent-700">${node.interval}</span>
+
+</div>
+<div class="text-xs sm:text-sm font-semibold text-forest-600 mb-2">⏱️ $
+
+{node.time}</div>
+
+<p class="text-sm text-stone-600 leading-relaxed mb-3">${node.desc}</p>
+<div class="text-xs text-sky-900 bg-sky-50 border border-sky-200/70
+
+rounded-xl px-3 py-2 mb-4">
+
+<strong>💧 補水提示:</strong>${node.waterNote}
+</div>
+</div>
+<a href="https://www.google.com/maps/search/?api=1&query=$
+
+{encodeURIComponent(node.mapQuery)}"
+
+target="_blank" rel="noopener noreferrer"
+
+class="w-full py-2.5 px-4 rounded-xl bg-forest-800 hover:bg-forest-600 text-
+white text-xs sm:text-sm font-bold transition-colors flex items-center justify-center gap-2
+
+shadow-sm">
+
+<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2"
+
+viewBox="0 0 24 24">
+
+<path stroke-linecap="round" stroke-linejoin="round" d="M17.657
+16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+<path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0
+
+11-6 0 3 3 0 016 0z"></path>
+</svg>
+Google 地圖導航
+</a>
+</div>
+</div>
+`).join('');
+}
+
+// 遊程時間軸篩選
+const tabs = document.querySelectorAll('.route-tab');
+const timelineItems = document.querySelectorAll('.timeline-item');
+tabs.forEach(tab => {
+tab.addEventListener('click', () => {
+const filter = tab.dataset.filter;
+tabs.forEach(t => {
+t.classList.remove('bg-amberaccent-600', 'text-white', 'shadow');
+t.classList.add('text-cream-200');
+});
+tab.classList.add('bg-amberaccent-600', 'text-white', 'shadow');
+tab.classList.remove('text-cream-200');
+timelineItems.forEach(item => {
+if (filter === 'all' || item.dataset.type === filter) {
+item.classList.remove('hidden');
+} else {
+item.classList.add('hidden');
+}
+});
+});
+});
+// 複製店名 + Toast 提示
+function copyStoreName(name) {
+const tempInput = document.createElement('input');
+tempInput.value = name;
+document.body.appendChild(tempInput);
+tempInput.select();
+try {
+document.execCommand('copy');
+showToast(`已複製「${name}」`);
+} catch (err) {
+showToast('複製失敗,請手動複製');
+}
+document.body.removeChild(tempInput);
+}
+let toastTimer;
+function showToast(message) {
+const toast = document.getElementById('toast');
+toast.textContent = message;
+toast.classList.remove('opacity-0', 'translate-y-4', 'pointer-events-none');
+toast.classList.add('opacity-100', 'translate-y-0');
+clearTimeout(toastTimer);
+toastTimer = setTimeout(() => {
+toast.classList.remove('opacity-100', 'translate-y-0');
+
+toast.classList.add('opacity-0', 'translate-y-4', 'pointer-events-none');
+}, 2200);
+}
+// 初始化鐵馬道區塊
+renderBikeway();
+</script>
+</body>
+</html>
